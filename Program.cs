@@ -4,7 +4,19 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            List<int[]> testCases =
+            [
+                [ 7, 1, 5, 3, 6, 4 ],
+                [ 7, 6, 4, 3, 1 ],
+                [ 1, 2, 3, 4, 5 ],
+                [ 1 ],
+                []
+            ];
+
+            foreach (var testCase in testCases)
+            {
+                Console.WriteLine($"Maximum profit: {MaximizeProfit(testCase)}");
+            }
         }
 
         static int MaximizeProfit(int[] prices)
